@@ -73,7 +73,7 @@
 2.0.2优化新帐目脉冲账目功能
 
 */
-#define CFG_APP_VERSION                         "BW20_PLUSES_V2.0.2"        
+#define CFG_APP_VERSION                         "BW20_PLUSES_V1.0.0"        
 #define CFG_SDK_VERSION                         "AMEBA_RTOS_SDK_V1.0.1"    
 #define CFG_HARD_VERSION                        "BW20_LYY_V1.00"    
 
